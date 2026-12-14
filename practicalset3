@@ -1,0 +1,216 @@
+{
+  "nbformat": 4,
+  "nbformat_minor": 0,
+  "metadata": {
+    "colab": {
+      "provenance": [],
+      "authorship_tag": "ABX9TyORdm++ofDk2o8Cg75EpcQZ",
+      "include_colab_link": true
+    },
+    "kernelspec": {
+      "name": "python3",
+      "display_name": "Python 3"
+    },
+    "language_info": {
+      "name": "python"
+    }
+  },
+  "cells": [
+    {
+      "cell_type": "markdown",
+      "metadata": {
+        "id": "view-in-github",
+        "colab_type": "text"
+      },
+      "source": [
+        "<a href=\"https://colab.research.google.com/github/pothalaharshini17-tech/python-projects/blob/main/practicalset3\" target=\"_parent\"><img src=\"https://colab.research.google.com/assets/colab-badge.svg\" alt=\"Open In Colab\"/></a>"
+      ]
+    },
+    {
+      "cell_type": "markdown",
+      "source": [
+        "1.Write a python program to display a user entered name followed by good afternoon unsing input() function."
+      ],
+      "metadata": {
+        "id": "OnU_n6nU3wZf"
+      }
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "name = input(\"Enter your name: \")\n",
+        "print(\"Good Afternoon\",name)"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "CqXgjQJb4QkH",
+        "outputId": "618bdeeb-4186-44d1-fabd-8d6e1daf4d3c"
+      },
+      "execution_count": 1,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Enter your name: pallavi\n",
+            "Good Afternoon pallavi\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "markdown",
+      "source": [
+        "2.Write a program to fill the letter template given below with name and date.\n",
+        "letter='''\n",
+        "      Dear <|Name|>,\n",
+        "      You are selected!\n",
+        "      <|Date|>\n",
+        "      '''"
+      ],
+      "metadata": {
+        "id": "nsLHIz7a497v"
+      }
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "name=input(\"Enter your name:\")\n",
+        "date=input(\"Enter the date:\")\n",
+        "letter=f\"\"\"\n",
+        "Dear {name},\n",
+        "you are selected!\n",
+        "{date}\n",
+        "\"\"\"\n",
+        "print(letter)"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "Uktcs9gc58Tx",
+        "outputId": "ba4000e2-4b96-4191-f9eb-0abc1a475fe4"
+      },
+      "execution_count": 2,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Enter your name:harshini\n",
+            "Enter the date:13\n",
+            "\n",
+            "Dear harshini,\n",
+            "you are selected!\n",
+            "13\n",
+            "\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "markdown",
+      "source": [
+        "3.Write a program to detect double space in a string."
+      ],
+      "metadata": {
+        "id": "9qP26nZ2614w"
+      }
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "name=\"Python  Programming\"\n",
+        "print(name.find(\"  \"))"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "cygveaHS7DNQ",
+        "outputId": "6c708a62-7b36-45b6-94b0-22af5d179966"
+      },
+      "execution_count": 3,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "6\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "markdown",
+      "source": [
+        "4.Replace the double space from problem 3 with single spaces."
+      ],
+      "metadata": {
+        "id": "xttiei_47aeX"
+      }
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "name=\"Python  Programming\"\n",
+        "new_name=name.replace(\" \",\" \")\n",
+        "print(new_name)"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "UJUv2-ZN7qFw",
+        "outputId": "e33cd206-8b33-4103-e8af-43d7c2776b69"
+      },
+      "execution_count": 4,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Python  Programming\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "markdown",
+      "source": [
+        "5.Formrer the following letter using escape sequence characters."
+      ],
+      "metadata": {
+        "id": "dF3KkQjL8IFu"
+      }
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "letter=\"Dear Harry,\\n\\tThis python course is nice.\\nThanks!\"\n",
+        "print(letter)"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "zUtrpuUz8dWm",
+        "outputId": "7449e5c4-4665-4231-d7be-c90aa7ca4463"
+      },
+      "execution_count": 5,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Dear Harry,\n",
+            "\tThis python course is nice.\n",
+            "Thanks!\n"
+          ]
+        }
+      ]
+    }
+  ]
+}
